@@ -81,7 +81,12 @@
     const d=new FormData(this);
     const subject=encodeURIComponent('Travel enquiry from '+d.get('name'));
     const body=encodeURIComponent('Name: '+d.get('name')+'\nEmail: '+d.get('email')+'\nPreferred date: '+d.get('date')+'\nExperience: '+d.get('tour')+'\n\nMessage:\n'+d.get('message'));
-    window.location.href='mailto:YOUR-EMAIL@example.com?subject='+subject+'&body='+body;
+    window.location.href='mailto:ceyloratravelssl@gmail.com?subject='+subject+'&body='+body;
   });
 </script>
-</body></html>
+<div style="position:fixed;right:15px;bottom:20px;z-index:9999;display:flex;flex-direction:column;gap:10px;">
+<a href="https://wa.me/94714874049" target="_blank" style="background:#25D366;color:white;padding:14px 18px;border-radius:30px;text-decoration:none;font-weight:bold;">WhatsApp Booking</a>
+<a href="mailto:ceyloratravelssl@gmail.com" style="background:#102b3b;color:white;padding:14px 18px;border-radius:30px;text-decoration:none;font-weight:bold;">Email Us</a>
+</div>
+</body>
+</html>
